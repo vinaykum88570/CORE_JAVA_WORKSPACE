@@ -1,4 +1,4 @@
-package armstrongOrNot;
+	package armstrongOrNot;
 
 import java.util.Scanner;
 

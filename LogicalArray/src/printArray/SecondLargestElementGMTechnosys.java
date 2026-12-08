@@ -27,12 +27,14 @@ public class SecondLargestElementGMTechnosys {
         if(secondLargest == Integer.MIN_VALUE){
             return -1;
         }
+        
         return secondLargest;
     }
+    
     public static void main(String[] args) {
 
-        // int [] arr = {10, 5, 20, 8};
-        int [] arr = {7, 7, 7};
+         int [] arr = {10, 5, 20, 8};
+        // int [] arr = {7, 7, 7};
         // int [] arr = {4,9};
         int secondlarg = secondLargest(arr);
         System.out.println(secondlarg);

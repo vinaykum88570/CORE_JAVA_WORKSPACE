@@ -10,7 +10,7 @@
 ////class Demo extends A implements C{}
 //class Demo extends C,D{}
 //
-package M_Interface;
+package Interface;
 
 
 

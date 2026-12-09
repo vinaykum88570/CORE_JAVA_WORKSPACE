@@ -1,4 +1,4 @@
-package M_Interface;
+package Interface;
 
 interface A{
 	//Abstract Methods
